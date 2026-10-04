@@ -10,7 +10,7 @@
 
 # High level overview over the application functionality:
 
-TODO [add use case diagram here]
+![Use case diagram](https://github.com/user-attachments/assets/bf4b617d-3289-493b-aa4e-3904da54fb19)
 
 ***
 
