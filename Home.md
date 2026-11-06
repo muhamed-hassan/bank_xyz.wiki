@@ -6,3 +6,5 @@
 
 [Full example](https://github.com/muhamed-hassan/relational_dbms_foundation/wiki/Full-example)
 
+You check the implemented persistence-layer from [**HERE**](https://github.com/muhamed-hassan/bank_xyz/tree/master/src/main/java/app/persistence).
+
