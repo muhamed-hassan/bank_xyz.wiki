@@ -2,12 +2,7 @@
 
 ***
 
-# Perquisite:
+# Prerequisite:
 
 [Full example](https://github.com/muhamed-hassan/relational_dbms_foundation/wiki/Full-example)
 
-***
-
-# High level overview over the application functionality:
-
-![Use case diagram](https://github.com/user-attachments/assets/bf4b617d-3289-493b-aa4e-3904da54fb19)
